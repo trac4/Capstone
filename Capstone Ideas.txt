@@ -1,0 +1,12 @@
+Possible Ideas for Capstone:
+
+Transitive Win Tracker for College Basketball
+possible api's: https://api.collegebasketballdata.com/, https://ncaa-api.henrygd.me/openapi
+
+Recipe Sharing App - Create recipes, share them, group them by type (breakfast, dinner, lunch, vegan, etc) for others to see. Custom api's may be required
+
+Collab on a short story app - group of no more than 5 people hop online to create a short story for fun and jokes - may have to use completely custom api's here
+
+Think of a word app - competitive game where players think of a word that meets certain requirements (vowels, particular letter being the 4th character in a word, verbs, noun, etc.)
+possible api's to use: https://dictionaryapi.dev/ (completely free), https://www.wordsapi.com/ (2500 requests/day limit free tier, but can download 10% of the api dataset for free and place it elsewhere)
+
