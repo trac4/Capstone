@@ -1,0 +1,109 @@
+:root {
+    --primary: rgb(109, 196, 242);
+    --secondary: rgb(240, 248, 255)
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* PAGE BANNER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: var(--primary);
+}
+
+#Logo {
+    font-family: 'Lucida Handwriting', Helvetica, sans-serif;
+    margin: 0;
+    font-size: 40px;
+    color: black;
+}
+
+#Logo a{
+    color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* GREETING FOR USER */
+.home-greeting {
+    align-self: center;
+    margin: 0 150px;
+}
+
+.home-greeting h2 {
+    text-align: center;
+    font-size: 32px;
+}
+
+.home-greeting p, .home-greeting a {
+    color: black;
+    font-size: 20px;
+}
+
+.home-greeting a:hover {
+    color: var(--primary)
+}
+
+/*///////////////////*/
+/* GAME SCREEN */
+/*///////////////////*/
+
+
+form {
+    margin: 0 auto;
+    width: 400px;
+}
+
+form h2 {
+    /* text-align: center; */
+    color: var(--primary);
+}
+
+.submission {
+    display: flex;
+    justify-content: center;
+    padding: 2px;
+    
+}
+
+.submission input, .submission button {
+    border: 2px var(--primary) solid;
+}
+
+.submission button {
+    margin-left: -2px;
+    background: var(--primary);
+    color:white
+}
+
+.submission button:active {
+    background: rgb(84, 139, 168)
+}
+
+.submission input {
+    outline: none;
+    background-color: rgba(255, 235, 205, 0);
+}
+
+/* message for user: text color controlled dynamically via jsx in Question component */
+/* also centers the timer, the score, and the next question test*/
+#error-invalid-submission, #timer, .score {
+    text-align: center;
+}
+
+#next-question:hover {
+    cursor: pointer;
+    color: var(--primary)
+}
+
+#next-question {
+    margin: 0 500px;
+    text-align: center;
+}
